@@ -1,4 +1,4 @@
-name: .github/workflows/build-from-zip.yml
+name: Build StudySnap Android APK
 
 on:
   push:
